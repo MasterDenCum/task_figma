@@ -1,0 +1,1042 @@
+/* Основные стили */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0a0a0a;
+    color: #f0f0f0;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section {
+    padding: 80px 0;
+}
+
+.dark {
+    background-color: #111;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.8rem;
+    margin-bottom: 20px;
+    color: #ff4500;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.section-subtitle {
+    text-align: center;
+    font-size: 1.2rem;
+    margin-bottom: 50px;
+    color: #aaa;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* Верхняя панель навигации */
+.navbar {
+    background-color: rgba(10, 10, 10, 0.95);
+    padding: 15px 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 2px solid #ff4500;
+    box-shadow: 0 4px 12px rgba(255, 69, 0, 0.2);
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #ff4500;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+}
+
+.logo i {
+    margin-right: 10px;
+    font-size: 2rem;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+}
+
+.nav-menu li {
+    margin-left: 30px;
+}
+
+.nav-menu a {
+    color: #f0f0f0;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: color 0.3s;
+    display: flex;
+    align-items: center;
+}
+
+.nav-menu a i {
+    margin-right: 8px;
+    font-size: 1.2rem;
+}
+
+.nav-menu a:hover {
+    color: #ff4500;
+}
+
+.auth-status {
+    background-color: #222;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+}
+
+/* Герой-секция */
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                url('https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-top: 70px;
+}
+
+.hero-overlay {
+    max-width: 800px;
+    padding: 30px;
+}
+
+.hero h1 {
+    font-size: 4.5rem;
+    margin-bottom: 20px;
+    color: #fff;
+    text-shadow: 0 0 10px rgba(255, 69, 0, 0.7);
+}
+
+.hero h2 {
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+    color: #ff4500;
+}
+
+.hero p {
+    font-size: 1.5rem;
+    margin-bottom: 40px;
+    color: #ddd;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: #ff4500;
+    color: white;
+    padding: 15px 40px;
+    font-size: 1.3rem;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: all 0.3s;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.cta-button:hover {
+    background-color: #ff5500;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(255, 69, 0, 0.4);
+}
+
+/* О событии */
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    margin-top: 40px;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text p {
+    margin-bottom: 20px;
+    font-size: 1.2rem;
+    line-height: 1.8;
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Расписание */
+.schedule-notice {
+    background-color: #222;
+    border-left: 5px solid #ff4500;
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+}
+
+.schedule-notice i {
+    color: #ff4500;
+    font-size: 1.5rem;
+    margin-right: 15px;
+}
+
+.schedule-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 600px;
+}
+
+.concert-grid-center {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    max-width: 900px;
+    width: 100%;
+    margin: 0 auto;
+    align-items: center;
+}
+
+.concert-card-large {
+    background: linear-gradient(145deg, #1a1a1a, #222);
+    border-radius: 20px;
+    overflow: hidden;
+    width: 100%;
+    max-width: 800px;
+    transition: all 0.3s ease;
+    border: 2px solid #333;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: column;
+}
+
+.concert-card-large:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(255, 69, 0, 0.2);
+    border-color: #ff4500;
+}
+
+.concert-date-large {
+    background: linear-gradient(135deg, #ff4500, #ff5500);
+    color: white;
+    text-align: center;
+    padding: 25px 20px;
+    min-width: 140px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.date-day {
+    font-size: 3.5rem;
+    font-weight: 900;
+    line-height: 1;
+    margin-bottom: 5px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.date-month {
+    font-size: 1.6rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.concert-info-large {
+    padding: 30px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.concert-info-large h3 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #fff;
+    line-height: 1.3;
+}
+
+.concert-info-large h3 i {
+    color: #ffcc00;
+    margin-right: 10px;
+}
+
+.concert-time, .concert-location {
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    color: #ddd;
+    display: flex;
+    align-items: center;
+    padding: 8px 0;
+}
+
+.concert-time i, .concert-location i {
+    margin-right: 15px;
+    font-size: 1.5rem;
+    color: #ff4500;
+    min-width: 25px;
+    text-align: center;
+}
+
+.btn-register-large {
+    background: linear-gradient(to right, #333, #444);
+    color: white;
+    border: none;
+    padding: 22px;
+    font-size: 1.4rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.btn-register-large:hover {
+    background: linear-gradient(to right, #ff4500, #ff5500);
+    letter-spacing: 2px;
+}
+
+.btn-register-large i {
+    font-size: 1.6rem;
+}
+
+/* Стили для главного концерта */
+.main-concert {
+    border-width: 3px;
+    border-color: #ffcc00;
+    position: relative;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.main-concert::before {
+    content: "";
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 200px;
+    height: 30px;
+    background: linear-gradient(135deg, #ff4500, #ffcc00);
+    border-radius: 0 0 15px 15px;
+    z-index: 1;
+}
+
+.main-date {
+    background: linear-gradient(135deg, #ffcc00, #ffaa00);
+    color: #222;
+    position: relative;
+}
+
+.main-badge {
+    position: absolute;
+    top: -30px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #222;
+    color: #ffcc00;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    white-space: nowrap;
+    z-index: 2;
+    border: 2px solid #ffcc00;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.concert-features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+    padding: 15px;
+    background: rgba(255, 69, 0, 0.1);
+    border-radius: 10px;
+    border-left: 4px solid #ff4500;
+}
+
+.concert-features span {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.concert-features i {
+    color: #4caf50;
+}
+
+.main-btn {
+    background: linear-gradient(to right, #ffcc00, #ffaa00);
+    color: #222;
+    font-weight: 800;
+    font-size: 1.5rem;
+    padding: 25px;
+}
+
+.main-btn:hover {
+    background: linear-gradient(to right, #ffdd00, #ffbb00);
+    color: #000;
+}
+
+/* Отступ для кнопки в расписании */
+.schedule-button {
+    margin-top: 60px;
+    padding-top: 30px;
+    border-top: 1px solid #333;
+}
+
+.schedule-button .cta-button {
+    font-size: 1.3rem;
+    padding: 20px 50px;
+    background: linear-gradient(45deg, #ff4500, #ff5500);
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(255, 69, 0, 0.3);
+    transition: all 0.3s ease;
+}
+
+.schedule-button .cta-button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 15px 40px rgba(255, 69, 0, 0.5);
+}
+
+.schedule-button .cta-button i {
+    margin-right: 15px;
+    font-size: 1.5rem;
+}
+
+/* Форма регистрации */
+.registration-form {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #1a1a1a;
+    padding: 40px;
+    border-radius: 10px;
+    border: 1px solid #333;
+}
+
+.form-row {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    flex: 1;
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: #fff;
+    display: flex;
+    align-items: center;
+}
+
+.form-group label i {
+    margin-right: 10px;
+    color: #ff4500;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 15px;
+    background-color: #222;
+    border: 1px solid #444;
+    border-radius: 5px;
+    color: #fff;
+    font-size: 1rem;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #ff4500;
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.checkbox-group input {
+    width: auto;
+    margin-right: 10px;
+}
+
+.checkbox-group label {
+    margin-bottom: 0;
+}
+
+.submit-btn {
+    background-color: #ff4500;
+    color: white;
+    border: none;
+    padding: 18px 40px;
+    font-size: 1.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.submit-btn i {
+    margin-right: 10px;
+    font-size: 1.4rem;
+}
+
+.submit-btn:hover {
+    background-color: #ff5500;
+}
+
+.success-message {
+    background-color: #1a3c1a;
+    border: 1px solid #2e7d32;
+    border-radius: 10px;
+    padding: 30px;
+    margin-top: 30px;
+    text-align: center;
+}
+
+.success-message h3 {
+    color: #4caf50;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.success-message h3 i {
+    margin-right: 10px;
+    font-size: 1.8rem;
+}
+
+.success-message p {
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+/* Как добраться */
+.location-content {
+    display: flex;
+    gap: 50px;
+    margin-top: 40px;
+}
+
+.location-info {
+    flex: 1;
+}
+
+.location-info h3 {
+    color: #ff4500;
+    margin: 25px 0 15px;
+    display: flex;
+    align-items: center;
+}
+
+.location-info h3 i {
+    margin-right: 10px;
+}
+
+.location-info p {
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.location-map {
+    flex: 1;
+}
+
+.map-placeholder {
+    background-color: #222;
+    height: 300px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #aaa;
+    border: 2px dashed #444;
+}
+
+.map-placeholder i {
+    font-size: 5rem;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.organizer-info {
+    margin-top: 50px;
+    padding-top: 30px;
+    border-top: 1px solid #333;
+}
+
+.organizer-info h3 {
+    color: #ff4500;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.organizer-info h3 i {
+    margin-right: 10px;
+}
+
+/* Футер */
+footer {
+    background-color: #111;
+    padding: 50px 0 30px;
+    border-top: 1px solid #333;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.footer-logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #ff4500;
+    display: flex;
+    align-items: center;
+}
+
+.footer-logo i {
+    margin-right: 10px;
+    font-size: 2rem;
+}
+
+.footer-links {
+    display: flex;
+    gap: 20px;
+}
+
+.footer-links a {
+    color: #aaa;
+    text-decoration: none;
+    font-size: 1.5rem;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: #ff4500;
+}
+
+.footer-info {
+    text-align: right;
+    color: #777;
+    width: 100%;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #333;
+}
+
+/* Модальное окно */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    z-index: 2000;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background-color: #1a1a1a;
+    padding: 40px;
+    border-radius: 10px;
+    max-width: 500px;
+    width: 90%;
+    border: 2px solid #ff4500;
+    position: relative;
+}
+
+.close-modal {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 2rem;
+    color: #aaa;
+    cursor: pointer;
+}
+
+.close-modal:hover {
+    color: #fff;
+}
+
+.modal-content h3 {
+    color: #ff4500;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.modal-content h3 i {
+    margin-right: 10px;
+}
+
+/* Адаптивность */
+@media (max-width: 992px) {
+    .hero h1 {
+        font-size: 3.5rem;
+    }
+    
+    .hero h2 {
+        font-size: 1.8rem;
+    }
+    
+    .about-content,
+    .location-content {
+        flex-direction: column;
+    }
+    
+    .nav-menu {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+    
+    .section-title {
+        font-size: 2.2rem;
+    }
+    
+    .hero h1 {
+        font-size: 2.8rem;
+    }
+    
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+    
+    .footer-info {
+        text-align: center;
+    }
+}
+
+/* Адаптивность для больших карточек */
+@media (max-width: 768px) {
+    .concert-grid-center {
+        gap: 30px;
+    }
+    
+    .concert-card-large {
+        max-width: 95%;
+    }
+    
+    .concert-info-large h3 {
+        font-size: 1.6rem;
+    }
+    
+    .concert-time, .concert-location {
+        font-size: 1.1rem;
+    }
+    
+    .date-day {
+        font-size: 2.8rem;
+    }
+    
+    .date-month {
+        font-size: 1.3rem;
+    }
+    
+    .concert-features {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .btn-register-large {
+        font-size: 1.2rem;
+        padding: 18px;
+    }
+    
+    .main-btn {
+        font-size: 1.3rem;
+        padding: 20px;
+    }
+}
+/* Обновляем навигацию для мобильных */
+@media (max-width: 768px) {
+    .nav-menu {
+        display: none !important;
+    }
+    
+    .burger-menu {
+        display: block !important;
+    }
+    
+    /* Скрываем статус пользователя в навбаре на мобильных */
+    .auth-status {
+        display: none !important;
+    }
+    
+    /* Уменьшаем логотип для освобождения места */
+    .logo {
+        font-size: 1.4rem;
+    }
+    
+    .logo i {
+        font-size: 1.6rem;
+    }
+}
+
+/* Мобильное меню - статус пользователя */
+.mobile-user-status {
+    padding: 15px 20px;
+    background: rgba(255, 69, 0, 0.1);
+    border-radius: 8px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600;
+    border: 1px solid rgba(255, 69, 0, 0.3);
+}
+
+.mobile-user-status i {
+    color: #ff4500;
+    font-size: 1.2rem;
+}
+
+.mobile-user-status span {
+    color: #ff4500;
+    flex-grow: 1;
+}
+
+/* Бургер меню */
+.burger-menu {
+    display: none;
+    background: #ff4500;
+    border: none;
+    color: white;
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    font-size: 1.5rem;
+    cursor: pointer;
+    position: fixed;
+    top: 15px;
+    right: 15px;
+    z-index: 1002;
+    box-shadow: 0 4px 12px rgba(255, 69, 0, 0.3);
+}
+
+.mobile-nav-menu {
+    position: fixed;
+    top: 80px;
+    right: 15px;
+    background: rgba(26, 26, 26, 0.98);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 20px;
+    display: none;
+    flex-direction: column;
+    gap: 12px;
+    min-width: 250px;
+    z-index: 1001;
+    border: 1px solid #333;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    max-height: 80vh;
+    overflow-y: auto;
+}
+
+.mobile-nav-menu.active {
+    display: flex;
+}
+
+.mobile-nav-menu a {
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transition: all 0.3s;
+    font-size: 1.1rem;
+}
+
+.mobile-nav-menu a:hover {
+    background: rgba(255, 69, 0, 0.2);
+    color: #ff4500;
+    transform: translateX(5px);
+}
+
+.mobile-nav-menu a i {
+    width: 20px;
+    text-align: center;
+    font-size: 1.2rem;
+}
+
+/* Анимация для мобильного меню */
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.mobile-nav-menu.active a {
+    animation: slideIn 0.3s ease forwards;
+    opacity: 0;
+}
+
+.mobile-nav-menu.active a:nth-child(1) { animation-delay: 0.1s; }
+.mobile-nav-menu.active a:nth-child(2) { animation-delay: 0.15s; }
+.mobile-nav-menu.active a:nth-child(3) { animation-delay: 0.2s; }
+.mobile-nav-menu.active a:nth-child(4) { animation-delay: 0.25s; }
+.mobile-nav-menu.active a:nth-child(5) { animation-delay: 0.3s; }
+
+/* Кнопка "Наверх" */
+.scroll-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: linear-gradient(135deg, #ff4500, #ff5500);
+    color: white;
+    border: none;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    cursor: pointer;
+    z-index: 999;
+    box-shadow: 0 6px 20px rgba(255, 69, 0, 0.4);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px);
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.scroll-to-top.visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.scroll-to-top:hover {
+    background: linear-gradient(135deg, #ff5500, #ff6500);
+    transform: scale(1.1);
+    box-shadow: 0 8px 25px rgba(255, 69, 0, 0.6);
+}
+
+/* Анимация пульсации для кнопок */
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(255, 69, 0, 0.4);
+    }
+    70% {
+        box-shadow: 0 0 0 10px rgba(255, 69, 0, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(255, 69, 0, 0);
+    }
+}
+
+.scroll-to-top.visible {
+    animation: pulse 2s infinite;
+}
+
+@media (max-width: 768px) {
+    .scroll-to-top {
+        bottom: 20px;
+        right: 20px;
+        width: 50px;
+        height: 50px;
+    }
+    
+    .burger-menu {
+        width: 45px;
+        height: 45px;
+        top: 12px;
+        right: 12px;
+    }
+    
+    .mobile-nav-menu {
+        top: 70px;
+        right: 10px;
+        min-width: 220px;
+    }
+    
+    .mobile-user-status {
+        padding: 12px 15px;
+        font-size: 0.95rem;
+    }
+}
